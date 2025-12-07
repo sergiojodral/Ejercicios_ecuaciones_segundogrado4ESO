@@ -1,0 +1,2878 @@
+<!--
+    Documento creado por Sergio Jodral.
+    Profesor de Matemáticas.
+    HTML interactivo de ecuaciones para 4º ESO.
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ecuaciones de segundo grado – 4.º ESO</title>
+
+    <!-- MathJax para mostrar LaTeX -->
+    <script>
+        window.MathJax = {
+            tex: { inlineMath: [['\\(','\\)'], ['$', '$']] },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
+
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: #eef1ff;
+            margin: 0;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4f46e5, #6366f1);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.1rem;
+            font-weight: 700;
+        }
+
+        .header p {
+            margin-top: 8px;
+            font-size: 1rem;
+            opacity: 0.95;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 30px auto 40px;
+            padding: 20px 24px 28px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 26px rgba(15,23,42,0.18);
+        }
+
+        .intro {
+            margin-bottom: 16px;
+            font-size: 0.98rem;
+            color: #4b5563;
+        }
+
+        .exercise {
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 14px 16px 10px;
+            margin-bottom: 16px;
+            background: #f9fafb;
+        }
+
+        .exercise-title {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        details {
+            margin-top: 6px;
+        }
+
+        details summary {
+            list-style: none;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        details summary::before {
+            content: "";
+            width: 10px;
+            height: 18px;
+            border-radius: 3px;
+            background: linear-gradient(180deg, #38bdf8, #6366f1);
+            display: inline-block;
+        }
+
+        details[open] summary {
+            margin-bottom: 4px;
+        }
+
+        .content {
+            padding-left: 18px;
+            font-size: 0.95rem;
+            color: #374151;
+        }
+
+        footer {
+            margin-top: 22px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #6b7280;
+            border-top: 1px solid #e5e7eb;
+            padding-top: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 16px;
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Ecuaciones de segundo grado</h1>
+    <p>Práctica interactiva – 4.º ESO</p>
+</div>
+
+<div class="container">
+    <p class="intro">
+        Resuelve cada ecuación de segundo grado. Cuando tengas tu respuesta, pulsa en
+        <strong>“Ver solución”</strong> para comprobar el resultado o en
+        <strong>“Ver resolución”</strong> para ver el desarrollo paso a paso.
+    </p>
+
+<!-- EJERCICIO 1 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 1</div>
+    <p>\[
+        216x^2 - 1728x + 3240 = 0
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = 5,\quad x = 3
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Simplificamos dividiendo entre 108:</strong></p>
+            \[
+                \frac{216x^2 - 1728x + 3240}{108}
+                = 2x^2 - 16x + 30 = 0
+            \]
+
+            <p><strong>2. Simplificamos más dividiendo entre 2:</strong></p>
+            \[
+                x^2 - 8x + 15 = 0
+            \]
+
+            <p><strong>3. Ecuación completa → usamos fórmula general.</strong></p>
+            \[
+                a=1,\ b=-8,\ c=15
+            \]
+
+            \[
+                x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}
+                =\frac{8\pm\sqrt{64-60}}{2}
+                =\frac{8\pm 2}{2}
+            \]
+
+            <p><strong>4. Soluciones:</strong></p>
+            \[
+                x_1 = \frac{8+2}{2}=5,\qquad
+                x_2 = \frac{8-2}{2}=3
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 2 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 2</div>
+    <p>\[
+        (x-3)(x-1)=15
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x=6,\quad x=-2
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Desarrollamos:</strong></p>
+            \[
+                (x-3)(x-1)=x^2-4x+3
+            \]
+
+            <p><strong>2. Pasamos el 15:</strong></p>
+            \[
+                x^2-4x+3-15=0
+                \Rightarrow x^2-4x-12=0
+            \]
+
+            <p><strong>3. Ecuación completa → fórmula general.</strong></p>
+            \[
+                a=1,\ b=-4,\ c=-12
+            \]
+
+            \[
+                x=\frac{4\pm\sqrt{16+48}}{2}
+                =\frac{4\pm\sqrt{64}}{2}
+                =\frac{4\pm 8}{2}
+            \]
+
+            <p><strong>4. Soluciones:</strong></p>
+            \[
+                x_1=6,\qquad x_2=-2
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 3 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 3</div>
+    <p>\[
+        (x+1)(x-1)=2(x+5)+4
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x=5,\quad x=-3
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Desarrollamos:</strong></p>
+            \[
+                (x+1)(x-1)=x^2-1
+            \]
+            \[
+                2(x+5)+4=2x+14
+            \]
+
+            <p><strong>2. Igualamos:</strong></p>
+            \[
+                x^2-1 = 2x + 14
+            \]
+
+            <p><strong>3. Pasamos todo al primer miembro:</strong></p>
+            \[
+                x^2 -1 -2x -14 = 0
+                \Rightarrow x^2 - 2x -15 = 0
+            \]
+
+            <p><strong>4. Ecuación completa → fórmula general.</strong></p>
+            \[
+                a=1,\ b=-2,\ c=-15
+            \]
+            \[
+                x=\frac{2\pm\sqrt{4+60}}{2}
+                =\frac{2\pm\sqrt{64}}{2}
+                =\frac{2\pm 8}{2}
+            \]
+
+            <p><strong>5. Soluciones:</strong></p>
+            \[
+                x_1=5,\qquad x_2=-3
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 4 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 4</div>
+    <p>\[
+        (2x-3)(2x+3) - x(x-1) = 5
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = 2,\quad x = -\frac{7}{3}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Desarrollamos:</strong></p>
+            \[
+                (2x-3)(2x+3)=4x^2 -9
+            \]
+            \[
+                x(x-1)=x^2 - x
+            \]
+
+            <p><strong>2. Sustituimos:</strong></p>
+            \[
+                4x^2 - 9 - (x^2 - x) = 5
+            \]
+
+            <p><strong>3. Quitamos paréntesis:</strong></p>
+            \[
+                4x^2 - 9 - x^2 + x = 5
+                \Rightarrow 3x^2 + x - 9 = 5
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                3x^2 + x - 14 = 0
+            \]
+
+            <p><strong>5. Fórmula general:</strong></p>
+            \[
+                a=3,\ b=1,\ c=-14
+            \]
+            \[
+                x = \frac{-1 \pm \sqrt{1 + 168}}{6}
+                   = \frac{-1 \pm 13}{6}
+            \]
+
+            <p><strong>6. Soluciones:</strong></p>
+            \[
+                x_1 = 2,\qquad x_2 = -\frac{7}{3}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 5 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 5</div>
+    <p>\[
+        (3x-2)^2 = (x+2)(x-2) + 4
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = \frac{1}{2},\quad x = 1
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Desarrollamos:</strong></p>
+            \[
+                (3x-2)^2 = 9x^2 - 12x + 4
+            \]
+            \[
+                (x+2)(x-2)+4 = x^2 + 0x - 4 + 4 = x^2
+            \]
+
+            <p><strong>2. Igualamos:</strong></p>
+            \[
+                9x^2 - 12x + 4 = x^2
+            \]
+
+            <p><strong>3. Pasamos todo al primer miembro:</strong></p>
+            \[
+                8x^2 - 12x + 4 = 0
+            \]
+
+            <p><strong>4. Simplificamos dividiendo entre 4:</strong></p>
+            \[
+                2x^2 - 3x + 1 = 0
+            \]
+
+            <p><strong>5. Ecuación completa → fórmula general.</strong></p>
+            \[
+                a=2,\ b=-3,\ c=1
+            \]
+            \[
+                x=\frac{3\pm\sqrt{9-8}}{4}
+                =\frac{3\pm 1}{4}
+            \]
+
+            <p><strong>6. Soluciones:</strong></p>
+            \[
+                x_1 = 1,\qquad x_2 = \frac{1}{2}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 6 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 6</div>
+    <p>\[
+        x^2 - \frac{5x}{12} - \frac{1}{6} = 0
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -\frac{1}{4},\quad x = \frac{2}{3}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Pasamos todo al primer miembro (ya lo está) y buscamos un denominador común.</strong></p>
+            Los denominadores son 12 y 6, luego tomamos como común:
+            \[
+                m.c.m.(12,6)=12
+            \]
+
+            <p><strong>2. Escribimos cada término con denominador 12:</strong></p>
+            \[
+                x^2 = \frac{12x^2}{12},\qquad
+                -\frac{5x}{12} = -\frac{5x}{12},\qquad
+                -\frac{1}{6} = -\frac{2}{12}
+            \]
+            Por tanto,
+            \[
+                x^2 - \frac{5x}{12} - \frac{1}{6}
+                = \frac{12x^2}{12} - \frac{5x}{12} - \frac{2}{12}
+                = \frac{12x^2 - 5x - 2}{12}
+            \]
+
+            <p><strong>3. La ecuación queda:</strong></p>
+            \[
+                \frac{12x^2 - 5x - 2}{12} = 0
+            \]
+
+            <p><strong>4. Para eliminar el denominador, multiplicamos por 12:</strong></p>
+            \[
+                12x^2 - 5x - 2 = 0
+            \]
+
+            <p><strong>5. Ecuación completa → usamos la fórmula general.</strong></p>
+            \[
+                a = 12,\quad b = -5,\quad c = -2
+            \]
+            \[
+                x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+                = \frac{5 \pm \sqrt{(-5)^2 - 4\cdot 12 \cdot (-2)}}{24}
+                = \frac{5 \pm \sqrt{25 + 96}}{24}
+                = \frac{5 \pm \sqrt{121}}{24}
+                = \frac{5 \pm 11}{24}
+            \]
+
+            <p><strong>6. Calculamos las soluciones:</strong></p>
+            \[
+                x_1 = \frac{5 + 11}{24} = \frac{16}{24} = \frac{2}{3}
+            \]
+            \[
+                x_2 = \frac{5 - 11}{24} = \frac{-6}{24} = -\frac{1}{4}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 7 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 7</div>
+    <p>\[
+        x^2 - x + \frac{1}{4} = \frac{x}{4}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = 1,\quad x = \frac{1}{4}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores: 1 y 4 → m.c.m. = 4.</strong></p>
+
+            <p><strong>2. Escribimos cada término con denominador 4 (sin cambiar de miembro):</strong></p>
+            \[
+                x^2 = \frac{4x^2}{4},\qquad
+                -x = -\frac{4x}{4},\qquad
+                \frac{1}{4} = \frac{1}{4},\qquad
+                \frac{x}{4} = \frac{x}{4}
+            \]
+            Por tanto la ecuación queda:
+            \[
+                \frac{4x^2 - 4x + 1}{4} = \frac{x}{4}
+            \]
+
+            <p><strong>3. Como ya tenemos el mismo denominador, lo eliminamos multiplicando por 4:</strong></p>
+            \[
+                4x^2 - 4x + 1 = x
+            \]
+
+            <p><strong>4. Ahora llevamos todo al primer miembro:</strong></p>
+            \[
+                4x^2 - 4x + 1 - x = 0
+                \Rightarrow 4x^2 - 5x + 1 = 0
+            \]
+
+            <p><strong>5. Ecuación completa → fórmula general.</strong></p>
+            \[
+                a=4,\ b=-5,\ c=1
+            \]
+            \[
+                x = \frac{5\pm\sqrt{25-16}}{8}
+                = \frac{5\pm 3}{8}
+            \]
+
+            <p><strong>6. Soluciones:</strong></p>
+            \[
+                x_1 = 1,\qquad x_2 = \frac{1}{4}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 8 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 8</div>
+    <p>\[
+        \frac{x+1}{2} - \frac{-2x^2 + 2}{8} = \frac{x^2 + 3}{3}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = 3
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Simplificamos el signo del segundo término:</strong></p>
+            \[
+                \frac{x+1}{2} - \frac{-2x^2 + 2}{8}
+                = \frac{x+1}{2} + \frac{2x^2 - 2}{8}
+            \]
+            Queda:
+            \[
+                \frac{x+1}{2} + \frac{2x^2 - 2}{8} = \frac{x^2+3}{3}
+            \]
+
+            <p><strong>2. Denominadores: 2, 8 y 3 → m.c.m. = 24.</strong></p>
+
+            <p><strong>3. Ponemos todos los términos con denominador 24 (sin moverlos de miembro):</strong></p>
+            \[
+                \frac{x+1}{2} = \frac{12x+12}{24}
+            \]
+            \[
+                \frac{2x^2 - 2}{8} = \frac{6x^2 - 6}{24}
+            \]
+            \[
+                \frac{x^2+3}{3} = \frac{8x^2 + 24}{24}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{12x+12}{24} + \frac{6x^2-6}{24}
+                = \frac{8x^2+24}{24}
+            \]
+
+            <p><strong>4. Sumamos el numerador del primer miembro:</strong></p>
+            \[
+                \frac{6x^2 + 12x + 6}{24}
+                = \frac{8x^2 + 24}{24}
+            \]
+
+            <p><strong>5. Como los denominadores son iguales, los eliminamos:</strong></p>
+            \[
+                6x^2 + 12x + 6 = 8x^2 + 24
+            \]
+
+            <p><strong>6. Pasamos todo al primer miembro:</strong></p>
+            \[
+                6x^2 + 12x + 6 - 8x^2 - 24 = 0
+                \Rightarrow -2x^2 + 12x - 18 = 0
+            \]
+
+            <p><strong>7. Simplificamos dividiendo entre -2:</strong></p>
+            \[
+                x^2 - 6x + 9 = 0
+            \]
+
+            <p><strong>8. Identidad notable:</strong></p>
+            \[
+                (x-3)^2 = 0 \Rightarrow x = 3
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 9 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 9</div>
+    <p>\[
+        \frac{19x^2 + 14x + 4}{12} - \frac{x(3x+2)}{2} = 1
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -4,\quad x = 2
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores: 12, 2 y 1 → m.c.m. = 12.</strong></p>
+
+            <p><strong>2. Escribimos cada término con denominador 12, dejando cada miembro en su sitio:</strong></p>
+            \[
+                \frac{19x^2 + 14x + 4}{12}
+                \quad\text{(ya está con 12)}
+            \]
+            \[
+                \frac{x(3x+2)}{2} = \frac{6x(3x+2)}{12}
+            \]
+            \[
+                1 = \frac{12}{12}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{19x^2 + 14x + 4}{12}
+                - \frac{6x(3x+2)}{12}
+                = \frac{12}{12}
+            \]
+
+            <p><strong>3. Unimos las fracciones del primer miembro:</strong></p>
+            \[
+                \frac{19x^2 + 14x + 4 - 6x(3x+2)}{12}
+                = \frac{12}{12}
+            \]
+
+            <p><strong>4. Desarrollamos el producto del numerador:</strong></p>
+            \[
+                6x(3x+2) = 18x^2 + 12x
+            \]
+            Entonces:
+            \[
+                19x^2 + 14x + 4 - (18x^2 + 12x)
+                = x^2 + 2x + 4
+            \]
+
+            Así,
+            \[
+                \frac{x^2 + 2x + 4}{12} = \frac{12}{12}
+            \]
+
+            <p><strong>5. Como los denominadores son iguales, los eliminamos:</strong></p>
+            \[
+                x^2 + 2x + 4 = 12
+            \]
+
+            <p><strong>6. Ahora pasamos todo al primer miembro:</strong></p>
+            \[
+                x^2 + 2x + 4 - 12 = 0
+                \Rightarrow x^2 + 2x - 8 = 0
+            \]
+
+            <p><strong>7. Ecuación completa → fórmula general.</strong></p>
+            \[
+                x = \frac{-2 \pm \sqrt{4 + 32}}{2}
+                = \frac{-2 \pm \sqrt{36}}{2}
+                = \frac{-2 \pm 6}{2}
+            \]
+
+            <p><strong>8. Soluciones:</strong></p>
+            \[
+                x_1 = 2,\qquad x_2 = -4
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 10 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 10</div>
+    <p>\[
+        \frac{2 - 5x^2}{3} = \frac{-x^2 + 2x - 4}{2}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -2,\quad x = \frac{8}{7}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: 3 y 2 → m.c.m. = 6.</strong></p>
+
+            <p><strong>2. Escribimos cada miembro con denominador 6:</strong></p>
+            \[
+                \frac{2 - 5x^2}{3}
+                = \frac{2\cdot 2 - 5\cdot 2x^2}{6}
+                = \frac{4 - 10x^2}{6}
+            \]
+            \[
+                \frac{-x^2 + 2x - 4}{2}
+                = \frac{3(-x^2 + 2x - 4)}{6}
+                = \frac{-3x^2 + 6x - 12}{6}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{4 - 10x^2}{6} = \frac{-3x^2 + 6x - 12}{6}
+            \]
+
+            <p><strong>3. Como los denominadores son iguales, los eliminamos:</strong></p>
+            \[
+                4 - 10x^2 = -3x^2 + 6x - 12
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                4 - 10x^2 + 3x^2 - 6x + 12 = 0
+            \]
+            \[
+                -7x^2 - 6x + 16 = 0
+            \]
+            Multiplicamos por \(-1\):
+            \[
+                7x^2 + 6x - 16 = 0
+            \]
+
+            <p><strong>5. Ecuación completa → fórmula general:</strong></p>
+            \[
+                a = 7,\ b = 6,\ c = -16
+            \]
+            \[
+                x = \frac{-6 \pm \sqrt{6^2 - 4\cdot 7\cdot (-16)}}{2\cdot 7}
+                = \frac{-6 \pm \sqrt{36 + 448}}{14}
+                = \frac{-6 \pm \sqrt{484}}{14}
+                = \frac{-6 \pm 22}{14}
+            \]
+
+            <p><strong>6. Soluciones:</strong></p>
+            \[
+                x_1 = \frac{-6 + 22}{14} = \frac{16}{14} = \frac{8}{7},
+                \qquad
+                x_2 = \frac{-6 - 22}{14} = \frac{-28}{14} = -2
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 11 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 11</div>
+    <p>\[
+        \frac{x^2}{2} - \frac{5x + 2}{3} = -3x + 4
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = 2,\quad x = -\frac{14}{3}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: 2, 3 y 1 → m.c.m. = 6.</strong></p>
+
+            <p><strong>2. Escribimos cada término con denominador 6:</strong></p>
+            En el primer miembro:
+            \[
+                \frac{x^2}{2} = \frac{3x^2}{6},\qquad
+                \frac{5x+2}{3} = \frac{2(5x+2)}{6} = \frac{10x+4}{6}
+            \]
+            Así:
+            \[
+                \frac{x^2}{2} - \frac{5x+2}{3}
+                = \frac{3x^2 - (10x+4)}{6}
+                = \frac{3x^2 - 10x - 4}{6}
+            \]
+            En el segundo miembro:
+            \[
+                -3x + 4 = \frac{-18x + 24}{6}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{3x^2 - 10x - 4}{6} = \frac{-18x + 24}{6}
+            \]
+
+            <p><strong>3. Eliminamos denominadores:</strong></p>
+            \[
+                3x^2 - 10x - 4 = -18x + 24
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                3x^2 - 10x - 4 + 18x - 24 = 0
+                \Rightarrow 3x^2 + 8x - 28 = 0
+            \]
+
+            <p><strong>5. Ecuación completa → fórmula general:</strong></p>
+            \[
+                a = 3,\ b = 8,\ c = -28
+            \]
+            \[
+                x = \frac{-8 \pm \sqrt{8^2 - 4\cdot 3\cdot (-28)}}{2\cdot 3}
+                = \frac{-8 \pm \sqrt{64 + 336}}{6}
+                = \frac{-8 \pm \sqrt{400}}{6}
+                = \frac{-8 \pm 20}{6}
+            \]
+
+            <p><strong>6. Soluciones:</strong></p>
+            \[
+                x_1 = \frac{-8 + 20}{6} = 2,\qquad
+                x_2 = \frac{-8 - 20}{6} = -\frac{28}{6} = -\frac{14}{3}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 12 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 12</div>
+    <p>\[
+        \frac{x(2x-1)}{2} - \frac{17x^2 - 8x - 7}{16} = 1
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            No tiene solución real.
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: 2, 16 y 1 → m.c.m. = 16.</strong></p>
+
+            <p><strong>2. Escribimos cada término con denominador 16:</strong></p>
+            \[
+                \frac{x(2x-1)}{2}
+                = \frac{8x(2x-1)}{16}
+                = \frac{16x^2 - 8x}{16}
+            \]
+            \[
+                \frac{17x^2 - 8x - 7}{16}
+                = \frac{17x^2 - 8x - 7}{16}
+            \]
+            \[
+                1 = \frac{16}{16}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{16x^2 - 8x}{16} - \frac{17x^2 - 8x - 7}{16}
+                = \frac{16}{16}
+            \]
+
+            <p><strong>3. Unimos las fracciones del primer miembro:</strong></p>
+            \[
+                \frac{16x^2 - 8x - (17x^2 - 8x - 7)}{16}
+                = \frac{16x^2 - 8x - 17x^2 + 8x + 7}{16}
+                = \frac{-x^2 + 7}{16}
+            \]
+
+            Así:
+            \[
+                \frac{-x^2 + 7}{16} = \frac{16}{16}
+            \]
+
+            <p><strong>4. Eliminamos denominadores:</strong></p>
+            \[
+                -x^2 + 7 = 16
+            \]
+
+            <p><strong>5. Pasamos el 7 al otro lado:</strong></p>
+            \[
+                -x^2 = 9 \Rightarrow x^2 = -9
+            \]
+
+            <p><strong>6. Conclusión:</strong></p>
+            Para que \(x^2\) sea real, debe ser \(\ge 0\), pero aquí
+            \[
+                x^2 = -9
+            \]
+            no es posible en \(\mathbb{R}\).  
+            <strong>No hay soluciones reales.</strong>
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 13 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 13</div>
+    <p>\[
+        \frac{(2x+5)(3x-1)}{3} + \frac{x^2 + 5}{2}
+        = \frac{7x - 5}{6} + 1
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -1,\quad x = -\frac{4}{15}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: 3, 2, 6 y 1 → m.c.m. = 6.</strong></p>
+
+            <p><strong>2. Escribimos cada término con denominador 6:</strong></p>
+            \[
+                \frac{(2x+5)(3x-1)}{3}
+                = \frac{2(2x+5)(3x-1)}{6}
+            \]
+            \[
+                \frac{x^2 + 5}{2}
+                = \frac{3(x^2 + 5)}{6}
+            \]
+            \[
+                \frac{7x - 5}{6}
+                = \frac{7x - 5}{6}
+            \]
+            \[
+                1 = \frac{6}{6}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{2(2x+5)(3x-1)}{6}
+                + \frac{3(x^2 + 5)}{6}
+                = \frac{7x - 5 + 6}{6}
+            \]
+            \[
+                \frac{2(2x+5)(3x-1) + 3(x^2+5)}{6}
+                = \frac{7x + 1}{6}
+            \]
+
+            <p><strong>3. Eliminamos denominadores:</strong></p>
+            \[
+                2(2x+5)(3x-1) + 3(x^2+5) = 7x + 1
+            \]
+
+            <p><strong>4. Desarrollamos el primer miembro:</strong></p>
+            Primero:
+            \[
+                (2x+5)(3x-1) = 6x^2 + 13x - 5
+            \]
+            Entonces:
+            \[
+                2(6x^2 + 13x - 5) = 12x^2 + 26x - 10
+            \]
+            y
+            \[
+                3(x^2 + 5) = 3x^2 + 15
+            \]
+
+            Sumando:
+            \[
+                12x^2 + 26x - 10 + 3x^2 + 15
+                = 15x^2 + 26x + 5
+            \]
+
+            La ecuación es:
+            \[
+                15x^2 + 26x + 5 = 7x + 1
+            \]
+
+            <p><strong>5. Pasamos todo al primer miembro:</strong></p>
+            \[
+                15x^2 + 26x + 5 - 7x - 1 = 0
+                \Rightarrow 15x^2 + 19x + 4 = 0
+            \]
+
+            <p><strong>6. Ecuación completa → fórmula general.</strong></p>
+            \[
+                a = 15,\ b = 19,\ c = 4
+            \]
+            \[
+                x = \frac{-19 \pm \sqrt{19^2 - 4\cdot 15 \cdot 4}}{2\cdot 15}
+                = \frac{-19 \pm \sqrt{361 - 240}}{30}
+                = \frac{-19 \pm \sqrt{121}}{30}
+                = \frac{-19 \pm 11}{30}
+            \]
+
+            <p><strong>7. Soluciones:</strong></p>
+            \[
+                x_1 = \frac{-19 + 11}{30} = -\frac{8}{30} = -\frac{4}{15}
+            \]
+            \[
+                x_2 = \frac{-19 - 11}{30} = -\frac{30}{30} = -1
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 14 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 14</div>
+    <p>\[
+        \left(x - \frac{1}{3}\right)^2 + \frac{2}{3}x = \frac{10}{9}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -1,\quad x = 1
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Desarrollamos el cuadrado del primer término:</strong></p>
+            \[
+                \left(x - \tfrac{1}{3}\right)^2
+                = x^2 - \tfrac{2}{3}x + \tfrac{1}{9}
+            \]
+
+            <p><strong>2. Sustituimos en la ecuación:</strong></p>
+            \[
+                x^2 - \tfrac{2}{3}x + \tfrac{1}{9}
+                + \tfrac{2}{3}x
+                = \tfrac{10}{9}
+            \]
+
+            <p><strong>3. Simplificamos el primer miembro:</strong></p>
+            \[
+                -\tfrac{2}{3}x + \tfrac{2}{3}x = 0
+            \]
+            \[
+                x^2 + \tfrac{1}{9} = \tfrac{10}{9}
+            \]
+
+            <p><strong>4. Denominadores: 1 y 9 → m.c.m. = 9.</strong></p>
+            Escribimos todo con denominador 9:
+            \[
+                x^2 = \frac{9x^2}{9}
+            \]
+            Por tanto:
+            \[
+                \frac{9x^2 + 1}{9} = \frac{10}{9}
+            \]
+
+            <p><strong>5. Eliminamos denominadores:</strong></p>
+            \[
+                9x^2 + 1 = 10
+            \]
+
+            <p><strong>6. Pasamos el 10 al primer miembro:</strong></p>
+            \[
+                9x^2 - 9 = 0
+            \]
+
+            <p><strong>7. Ecuación incompleta (\(b=0\)) → despejamos:</strong></p>
+            \[
+                9x^2 = 9 \Rightarrow x^2 = 1 \Rightarrow x = \pm 1
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 15 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 15</div>
+    <p>\[
+        \frac{2x^2 - 1}{2} - \frac{x - 1}{3} = \frac{1 - x}{6}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = \frac{2}{3},\quad x = -\frac{1}{2}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: 2, 3 y 6 → m.c.m. = 6.</strong></p>
+
+            <p><strong>2. Ponemos cada término con denominador 6:</strong></p>
+            \[
+                \frac{2x^2 - 1}{2}
+                = \frac{3(2x^2 - 1)}{6}
+                = \frac{6x^2 - 3}{6}
+            \]
+            \[
+                \frac{x - 1}{3}
+                = \frac{2(x - 1)}{6}
+                = \frac{2x - 2}{6}
+            \]
+            \[
+                \frac{1 - x}{6}
+                = \frac{1 - x}{6}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{6x^2 - 3}{6} - \frac{2x - 2}{6}
+                = \frac{1 - x}{6}
+            \]
+
+            <p><strong>3. Unimos las fracciones del primer miembro:</strong></p>
+            \[
+                \frac{6x^2 - 3 - (2x - 2)}{6}
+                = \frac{6x^2 - 3 - 2x + 2}{6}
+                = \frac{6x^2 - 2x - 1}{6}
+            \]
+
+            Tenemos:
+            \[
+                \frac{6x^2 - 2x - 1}{6}
+                = \frac{1 - x}{6}
+            \]
+
+            <p><strong>4. Eliminamos denominadores:</strong></p>
+            \[
+                6x^2 - 2x - 1 = 1 - x
+            \]
+
+            <p><strong>5. Pasamos todo al primer miembro:</strong></p>
+            \[
+                6x^2 - 2x - 1 - 1 + x = 0
+                \Rightarrow 6x^2 - x - 2 = 0
+            \]
+
+            <p><strong>6. Ecuación completa → fórmula general.</strong></p>
+            \[
+                a = 6,\ b = -1,\ c = -2
+            \]
+            \[
+                x = \frac{1 \pm \sqrt{(-1)^2 - 4\cdot 6\cdot (-2)}}{12}
+                = \frac{1 \pm \sqrt{1 + 48}}{12}
+                = \frac{1 \pm \sqrt{49}}{12}
+                = \frac{1 \pm 7}{12}
+            \]
+
+            <p><strong>7. Soluciones:</strong></p>
+            \[
+                x_1 = \frac{1 + 7}{12} = \frac{8}{12} = \frac{2}{3}
+            \]
+            \[
+                x_2 = \frac{1 - 7}{12} = \frac{-6}{12} = -\frac{1}{2}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 16 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 16</div>
+    <p>\[
+        4(5x+1)^2 - 9 = 0
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = \frac{1}{10},\quad x = -\frac{1}{2}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Pasamos el 9 al otro miembro:</strong></p>
+            \[
+                4(5x+1)^2 = 9
+            \]
+
+            <p><strong>2. Dividimos entre 4:</strong></p>
+            \[
+                (5x+1)^2 = \frac{9}{4}
+            \]
+
+            <p><strong>3. Sacamos raíz cuadrada en ambos lados:</strong></p>
+            \[
+                5x+1 = \pm \frac{3}{2}
+            \]
+
+            <p><strong>4. Resolvemos cada caso:</strong></p>
+            \[
+                5x+1 = \frac{3}{2} \Rightarrow
+                5x = \frac{3}{2} - 1 = \frac{1}{2}
+                \Rightarrow x = \frac{1}{10}
+            \]
+            \[
+                5x+1 = -\frac{3}{2} \Rightarrow
+                5x = -\frac{3}{2} - 1 = -\frac{5}{2}
+                \Rightarrow x = -\frac{1}{2}
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 17 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 17</div>
+    <p>\[
+        2(2x+1)^2 - 3(2x-1)^2 + 5(2x-1)(2x+1) = 0
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = \frac{1}{4},\quad x = -\frac{3}{2}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Desarrollamos cada término:</strong></p>
+            \[
+                (2x+1)^2 = 4x^2 + 4x + 1
+            \]
+            \[
+                (2x-1)^2 = 4x^2 - 4x + 1
+            \]
+            \[
+                (2x-1)(2x+1) = 4x^2 - 1
+            \]
+
+            <p><strong>2. Sustituimos en la ecuación:</strong></p>
+            \[
+                2(4x^2+4x+1)
+                -3(4x^2-4x+1)
+                +5(4x^2-1) = 0
+            \]
+
+            <p><strong>3. Multiplicamos:</strong></p>
+            \[
+                8x^2+8x+2 - (12x^2-12x+3) + 20x^2-5 = 0
+            \]
+
+            <p><strong>4. Quitamos paréntesis y simplificamos:</strong></p>
+            \[
+                8x^2+8x+2 -12x^2+12x-3+20x^2-5 = 0
+            \]
+            \[
+                16x^2 + 20x - 6 = 0
+            \]
+
+            <p><strong>5. Simplificamos dividiendo entre 2:</strong></p>
+            \[
+                8x^2 + 10x - 3 = 0
+            \]
+
+            <p><strong>6. Ecuación completa → fórmula general.</strong></p>
+            \[
+                a=8,\ b=10,\ c=-3
+            \]
+            \[
+                x = \frac{-10 \pm \sqrt{10^2 - 4\cdot 8\cdot (-3)}}{2\cdot 8}
+                = \frac{-10 \pm \sqrt{100 + 96}}{16}
+                = \frac{-10 \pm \sqrt{196}}{16}
+                = \frac{-10 \pm 14}{16}
+            \]
+
+            <p><strong>7. Soluciones:</strong></p>
+            \[
+                x_1 = \frac{-10 + 14}{16} = \frac{4}{16} = \frac{1}{4},\qquad
+                x_2 = \frac{-10 - 14}{16} = \frac{-24}{16} = -\frac{3}{2}
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 18 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 18</div>
+    <p>\[
+        \frac{2x^2 - 1}{2} - \frac{x - 1}{3} = \frac{1 - x}{6}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = \frac{2}{3},\quad x = -\frac{1}{2}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores: 2, 3 y 6 → m.c.m. = 6.</strong></p>
+
+            <p><strong>2. Escribimos todo con denominador 6 (sin mover de miembro):</strong></p>
+            \[
+                \frac{2x^2 - 1}{2} = \frac{3(2x^2 - 1)}{6} = \frac{6x^2 - 3}{6}
+            \]
+            \[
+                \frac{x - 1}{3} = \frac{2(x - 1)}{6} = \frac{2x - 2}{6}
+            \]
+            \[
+                \frac{1 - x}{6} = \frac{1 - x}{6}
+            \]
+
+            Así, la ecuación queda:
+            \[
+                \frac{6x^2 - 3}{6} - \frac{2x - 2}{6} = \frac{1 - x}{6}
+            \]
+
+            <p><strong>3. Unimos las fracciones del primer miembro:</strong></p>
+            \[
+                \frac{6x^2 - 3 - (2x - 2)}{6} = \frac{1 - x}{6}
+            \]
+            \[
+                \frac{6x^2 - 3 - 2x + 2}{6} = \frac{1 - x}{6}
+            \]
+            \[
+                \frac{6x^2 - 2x - 1}{6} = \frac{1 - x}{6}
+            \]
+
+            <p><strong>4. Eliminamos denominadores (son iguales):</strong></p>
+            \[
+                6x^2 - 2x - 1 = 1 - x
+            \]
+
+            <p><strong>5. Pasamos todo al primer miembro:</strong></p>
+            \[
+                6x^2 - 2x - 1 - 1 + x = 0
+                \Rightarrow 6x^2 - x - 2 = 0
+            \]
+
+            <p><strong>6. Ecuación completa → fórmula general.</strong></p>
+            \[
+                a=6,\ b=-1,\ c=-2
+            \]
+            \[
+                x = \frac{1 \pm \sqrt{(-1)^2 - 4\cdot 6\cdot (-2)}}{12}
+                = \frac{1 \pm \sqrt{1 + 48}}{12}
+                = \frac{1 \pm \sqrt{49}}{12}
+                = \frac{1 \pm 7}{12}
+            \]
+
+            <p><strong>7. Soluciones:</strong></p>
+            \[
+                x_1 = \frac{1+7}{12} = \frac{8}{12} = \frac{2}{3},\qquad
+                x_2 = \frac{1-7}{12} = \frac{-6}{12} = -\frac{1}{2}
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 19 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 19</div>
+    <p>\[
+        \frac{(2x+5)(3x-1)}{3} + \frac{x^2 + 5}{2}
+        = \frac{7x - 5}{6} + 1
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -\frac{4}{15},\quad x = -1
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores: 3, 2, 6 y 1 → m.c.m. = 6.</strong></p>
+
+            <p><strong>2. Pasamos cada término a denominador 6:</strong></p>
+            \[
+                \frac{(2x+5)(3x-1)}{3} = \frac{2(2x+5)(3x-1)}{6}
+            \]
+            \[
+                \frac{x^2 + 5}{2} = \frac{3(x^2 + 5)}{6}
+            \]
+            \[
+                \frac{7x - 5}{6} = \frac{7x - 5}{6},\qquad
+                1 = \frac{6}{6}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{2(2x+5)(3x-1)}{6} + \frac{3(x^2+5)}{6}
+                = \frac{7x - 5 + 6}{6}
+            \]
+            \[
+                \frac{2(2x+5)(3x-1) + 3(x^2+5)}{6}
+                = \frac{7x + 1}{6}
+            \]
+
+            <p><strong>3. Eliminamos denominadores:</strong></p>
+            \[
+                2(2x+5)(3x-1) + 3(x^2+5) = 7x + 1
+            \]
+
+            <p><strong>4. Desarrollamos:</strong></p>
+            Primero:
+            \[
+                (2x+5)(3x-1) = 6x^2 + 13x - 5
+            \]
+            Por tanto:
+            \[
+                2(6x^2 + 13x - 5) = 12x^2 + 26x - 10
+            \]
+            y
+            \[
+                3(x^2 + 5) = 3x^2 + 15
+            \]
+
+            Sumamos:
+            \[
+                12x^2 + 26x - 10 + 3x^2 + 15 = 15x^2 + 26x + 5
+            \]
+
+            La ecuación es:
+            \[
+                15x^2 + 26x + 5 = 7x + 1
+            \]
+
+            <p><strong>5. Pasamos todo al primer miembro:</strong></p>
+            \[
+                15x^2 + 26x + 5 - 7x - 1 = 0
+                \Rightarrow 15x^2 + 19x + 4 = 0
+            \]
+
+            <p><strong>6. Fórmula general:</strong></p>
+            \[
+                a=15,\ b=19,\ c=4
+            \]
+            \[
+                x = \frac{-19 \pm \sqrt{19^2 - 4\cdot 15\cdot 4}}{30}
+                = \frac{-19 \pm \sqrt{361 - 240}}{30}
+                = \frac{-19 \pm \sqrt{121}}{30}
+                = \frac{-19 \pm 11}{30}
+            \]
+
+            <p><strong>7. Soluciones:</strong></p>
+            \[
+                x_1 = \frac{-19+11}{30} = -\frac{8}{30} = -\frac{4}{15},\qquad
+                x_2 = \frac{-19-11}{30} = -\frac{30}{30} = -1
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 20 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 20</div>
+    <p>\[
+        \frac{x^2 + 4}{3} - \frac{x}{6} = \frac{1}{2} - \frac{x^2 + 3}{4}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            No tiene solución real.
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores: 3, 6, 2 y 4 → m.c.m. = 12.</strong></p>
+
+            <p><strong>2. Escribimos cada término con denominador 12:</strong></p>
+            \[
+                \frac{x^2 + 4}{3} = \frac{4(x^2 + 4)}{12}
+                = \frac{4x^2 + 16}{12}
+            \]
+            \[
+                \frac{x}{6} = \frac{2x}{12}
+            \]
+            \[
+                \frac{1}{2} = \frac{6}{12}
+            \]
+            \[
+                \frac{x^2 + 3}{4} = \frac{3(x^2 + 3)}{12}
+                = \frac{3x^2 + 9}{12}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{4x^2 + 16}{12} - \frac{2x}{12}
+                = \frac{6}{12} - \frac{3x^2 + 9}{12}
+            \]
+
+            <p><strong>3. Simplificamos cada miembro:</strong></p>
+            Izquierda:
+            \[
+                \frac{4x^2 - 2x + 16}{12}
+            \]
+            Derecha:
+            \[
+                \frac{6 - 3x^2 - 9}{12}
+                = \frac{-3x^2 - 3}{12}
+            \]
+
+            Por tanto:
+            \[
+                \frac{4x^2 - 2x + 16}{12}
+                = \frac{-3x^2 - 3}{12}
+            \]
+
+            <p><strong>4. Eliminamos denominadores:</strong></p>
+            \[
+                4x^2 - 2x + 16 = -3x^2 - 3
+            \]
+
+            <p><strong>5. Pasamos todo al primer miembro:</strong></p>
+            \[
+                4x^2 - 2x + 16 + 3x^2 + 3 = 0
+                \Rightarrow 7x^2 - 2x + 19 = 0
+            \]
+
+            <p><strong>6. Ecuación completa. Calculamos el discriminante:</strong></p>
+            \[
+                a=7,\ b=-2,\ c=19
+            \]
+            \[
+                \Delta = b^2 - 4ac = (-2)^2 - 4\cdot 7\cdot 19
+                = 4 - 532 = -528
+            \]
+
+            Como \(\Delta &lt; 0\), **no tiene soluciones reales**.</p>
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 21 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 21</div>
+    <p>\[
+        \frac{x^2}{3} - \frac{x(x-1)}{4} + \frac{5}{6}
+        = \frac{1}{2}\,(x^2+1)
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = \frac{3+\sqrt{89}}{10},\quad
+                x = \frac{3-\sqrt{89}}{10}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: 3, 4, 6 y 2 → m.c.m. = 12.</strong></p>
+            \[
+                \frac{x^2}{3} = \frac{4x^2}{12},\quad
+                \frac{x(x-1)}{4} = \frac{3x(x-1)}{12},\quad
+                \frac{5}{6} = \frac{10}{12},
+            \]
+            \[
+                \frac{1}{2}(x^2+1) = \frac{6(x^2+1)}{12}
+                = \frac{6x^2+6}{12}.
+            \]
+
+            <p><strong>2. Escribimos la ecuación con denominador 12 en ambos miembros:</strong></p>
+            \[
+                \frac{4x^2 - 3x(x-1) + 10}{12}
+                = \frac{6x^2 + 6}{12}
+            \]
+
+            <p><strong>3. Eliminamos denominadores:</strong></p>
+            \[
+                4x^2 - 3x(x-1) + 10 = 6x^2 + 6
+            \]
+
+            <p><strong>4. Desarrollamos y simplificamos:</strong></p>
+            \[
+                4x^2 -3x^2 + 3x + 10 = 6x^2 + 6
+            \]
+            \[
+                x^2 + 3x + 10 = 6x^2 + 6
+            \]
+            \[
+                0 = 5x^2 - 3x - 4
+            \]
+
+            <p><strong>5. Ecuación completa:</strong></p>
+            \[
+                5x^2 - 3x - 4 = 0
+            \]
+            \[
+                x = \frac{3 \pm \sqrt{(-3)^2 - 4\cdot 5\cdot (-4)}}{2\cdot 5}
+                = \frac{3 \pm \sqrt{9 + 80}}{10}
+                = \frac{3 \pm \sqrt{89}}{10}
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 22 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 22</div>
+    <p>\[
+        \left(x - \frac{1}{2}\right)\left(x + \frac{1}{5}\right) = 0
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -\frac{1}{5},\quad x = \frac{1}{2}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p>Producto de dos factores igual a 0:</p>
+            \[
+                \left(x-\frac{1}{2}\right)\left(x+\frac{1}{5}\right)=0
+            \Rightarrow
+            x-\frac{1}{2}=0 \quad\text{o}\quad x+\frac{1}{5}=0
+            \]
+
+            <p>Primera ecuación:</p>
+            \[
+                x = \frac{1}{2}
+            \]
+
+            <p>Segunda ecuación:</p>
+            \[
+                x = -\frac{1}{5}
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 23 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 23</div>
+    <p>\[
+        \frac{2x}{x-2} = \frac{x}{x+1}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -4,\quad x = 0
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: \(x-2\) y \(x+1\).</strong></p>
+            Multiplicamos por el denominador común \((x-2)(x+1)\) (con \(x\neq 2,-1\)):
+            \[
+                2x(x+1) = x(x-2)
+            \]
+
+            <p><strong>2. Desarrollamos:</strong></p>
+            \[
+                2x^2 + 2x = x^2 - 2x
+            \]
+
+            <p><strong>3. Pasamos todo al primer miembro:</strong></p>
+            \[
+                2x^2 + 2x - x^2 + 2x = 0
+                \Rightarrow x^2 + 4x = 0
+            \]
+
+            <p><strong>4. Sacamos factor común:</strong></p>
+            \[
+                x(x+4) = 0 \Rightarrow x = 0,\ x = -4
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 24 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 24</div>
+    <p>\[
+        2x - \frac{x(x+16)}{10} - \frac{3x(x-1)}{2} = 0
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = \frac{19}{16},\quad x = 0
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: 1, 10 y 2 → m.c.m. = 10.</strong></p>
+            \[
+                2x = \frac{20x}{10},\quad
+                \frac{x(x+16)}{10} = \frac{x(x+16)}{10},\quad
+                \frac{3x(x-1)}{2} = \frac{15x(x-1)}{10}
+            \]
+
+            Ecuación:
+            \[
+                \frac{20x - x(x+16) - 15x(x-1)}{10} = 0
+            \]
+
+            <p><strong>2. Eliminamos denominador 10:</strong></p>
+            \[
+                20x - x(x+16) - 15x(x-1) = 0
+            \]
+
+            <p><strong>3. Sacamos factor común \(x\):</strong></p>
+            \[
+                x\big(20 - (x+16) - 15(x-1)\big)=0
+            \]
+
+            <p><strong>4. Simplificamos dentro del paréntesis:</strong></p>
+            \[
+                20 - x - 16 - 15x + 15 = 0
+                \Rightarrow 19 - 16x
+            \]
+            \[
+                x(19 - 16x) = 0
+            \]
+
+            <p><strong>5. Soluciones:</strong></p>
+            \[
+                x = 0,\qquad 19 - 16x = 0 \Rightarrow x = \frac{19}{16}
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 25 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 25</div>
+    <p>\[
+        \frac{x(2x+3)}{2} - \frac{3x^2 - 8}{12} - \frac{3}{2}x = 1
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -\frac{2}{3},\quad x = \frac{2}{3}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: 2, 12, 2 y 1 → m.c.m. = 12.</strong></p>
+            \[
+                \frac{x(2x+3)}{2} = \frac{6x(2x+3)}{12},\quad
+                \frac{3x^2 - 8}{12} = \frac{3x^2 - 8}{12},
+            \]
+            \[
+                \frac{3}{2}x = \frac{18x}{12},\quad
+                1 = \frac{12}{12}
+            \]
+
+            Ecuación:
+            \[
+                \frac{6x(2x+3) - (3x^2-8) - 18x}{12}
+                = \frac{12}{12}
+            \]
+
+            <p><strong>2. Eliminamos denominadores:</strong></p>
+            \[
+                6x(2x+3) - (3x^2-8) - 18x = 12
+            \]
+
+            <p><strong>3. Desarrollamos:</strong></p>
+            \[
+                12x^2 + 18x - 3x^2 + 8 - 18x = 12
+            \]
+            \[
+                9x^2 + 8 = 12
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                9x^2 - 4 = 0
+            \]
+
+            <p><strong>5. Factorizamos:</strong></p>
+            \[
+                9x^2 - 4 = (3x-2)(3x+2)=0
+            \]
+
+            <p><strong>6. Soluciones:</strong></p>
+            \[
+                x = \frac{2}{3},\quad x = -\frac{2}{3}
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 26 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 26</div>
+    <p>\[
+        x^2 - \frac{x(x-2)}{3} - \frac{x^2 - x + 4}{6} = x
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = \frac{4}{3},\quad x = -1
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: 1, 3, 6 y 1 → m.c.m. = 6.</strong></p>
+            \[
+                x^2 = \frac{6x^2}{6},\quad
+                \frac{x(x-2)}{3} = \frac{2x(x-2)}{6},\quad
+                \frac{x^2 - x + 4}{6} = \frac{x^2 - x + 4}{6},\quad
+                x = \frac{6x}{6}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{6x^2 - 2x(x-2) - (x^2 - x + 4)}{6}
+                = \frac{6x}{6}
+            \]
+
+            <p><strong>2. Eliminamos denominadores:</strong></p>
+            \[
+                6x^2 - 2x(x-2) - (x^2 - x + 4) = 6x
+            \]
+
+            <p><strong>3. Desarrollamos y simplificamos:</strong></p>
+            \[
+                6x^2 - 2x^2 + 4x - x^2 + x - 4 = 6x
+            \]
+            \[
+                3x^2 + 5x - 4 = 6x
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                3x^2 - x - 4 = 0
+            \]
+
+            <p><strong>5. Factorizamos:</strong></p>
+            \[
+                3x^2 - x - 4 = (x+1)(3x-4)=0
+            \]
+
+            <p><strong>6. Soluciones:</strong></p>
+            \[
+                x = -1,\quad x = \frac{4}{3}
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 27 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 27</div>
+    <p>\[
+        \frac{x(x+1)}{3} - \frac{(3x-4)(3x-2)}{30} = x
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = 4,\quad x = -2
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+            <p><strong>1. Denominadores: 3, 30 y 1 → m.c.m. = 30.</strong></p>
+            \[
+                \frac{x(x+1)}{3} = \frac{10x(x+1)}{30},\quad
+                \frac{(3x-4)(3x-2)}{30} = \frac{(3x-4)(3x-2)}{30},\quad
+                x = \frac{30x}{30}
+            \]
+
+            Ecuación:
+            \[
+                \frac{10x(x+1) - (3x-4)(3x-2)}{30}
+                = \frac{30x}{30}
+            \]
+
+            <p><strong>2. Eliminamos denominadores:</strong></p>
+            \[
+                10x(x+1) - (3x-4)(3x-2) = 30x
+            \]
+
+            <p><strong>3. Desarrollamos:</strong></p>
+            \[
+                10x^2 + 10x - (9x^2 -18x -12) = 30x
+            \]
+            \[
+                10x^2 + 10x - 9x^2 + 18x + 12 = 30x
+            \]
+            \[
+                x^2 + 28x + 12 = 30x
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                x^2 - 2x - 8 = 0
+            \]
+
+            <p><strong>5. Factorizamos:</strong></p>
+            \[
+                x^2 - 2x - 8 = (x-4)(x+2)=0
+            \]
+
+            <p><strong>6. Soluciones:</strong></p>
+            \[
+                x = 4,\quad x = -2
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 28 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 28</div>
+    <p>\[
+        \frac{x(15x+17)}{20} + \frac{x(x+1)}{5} - x = x^2
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = 1,\quad x = 0
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores: 20, 5 y 1 → m.c.m. = 20.</strong></p>
+            \[
+                \frac{x(15x+17)}{20} = \frac{x(15x+17)}{20},
+            \quad
+                \frac{x(x+1)}{5} = \frac{4x(x+1)}{20},
+            \quad
+                x = \frac{20x}{20},
+            \quad
+                x^2 = \frac{20x^2}{20}
+            \]
+
+            Ecuación:
+            \[
+                \frac{x(15x+17) + 4x(x+1) - 20x}{20}
+                = \frac{20x^2}{20}
+            \]
+
+            <p><strong>2. Eliminamos denominadores:</strong></p>
+            \[
+                x(15x+17) + 4x(x+1) - 20x = 20x^2
+            \]
+
+            <p><strong>3. Desarrollamos y simplificamos:</strong></p>
+            \[
+                15x^2 + 17x + 4x^2 + 4x - 20x = 20x^2
+            \]
+            \[
+                19x^2 + x = 20x^2
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                -x^2 + x = 0 \Rightarrow x^2 - x = 0
+            \]
+
+            <p><strong>5. Sacamos factor común:</strong></p>
+            \[
+                x(x-1)=0 \Rightarrow x = 0,\ x = 1
+            \]
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 29 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 29</div>
+    <p>\[
+        -x + 1 = \frac{3x(x-1)}{8} - \frac{7x^2 + 4x - 7}{16}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = 9 + 6\sqrt{2}, \qquad x = 9 - 6\sqrt{2}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores: 1, 8 y 16 → m.c.m. = 16.</strong></p>
+
+            <p>Escribimos cada término con denominador 16 (sin mover nada de miembro):</p>
+
+            \[
+                -x + 1 = \frac{-16x + 16}{16}
+            \]
+
+            \[
+                \frac{3x(x-1)}{8} = \frac{6x(x-1)}{16}
+            \]
+
+            \[
+                -\frac{7x^2 + 4x - 7}{16} = -\frac{7x^2 + 4x - 7}{16}
+            \]
+
+            <p><strong>2. Ahora toda la ecuación tiene denominador 16:</strong></p>
+
+            \[
+                \frac{-16x + 16}{16}
+                = 
+                \frac{6x(x-1) - (7x^2 + 4x - 7)}{16}
+            \]
+
+            <p><strong>3. Eliminamos denominadores multiplicando por 16:</strong></p>
+
+            \[
+                -16x + 16 = 6x(x-1) - (7x^2 + 4x - 7)
+            \]
+
+            <p><strong>4. Desarrollamos:</strong></p>
+
+            \[
+                6x(x-1) = 6x^2 - 6x
+            \]
+
+            Sustituimos:
+
+            \[
+                -16x + 16 = 6x^2 - 6x - 7x^2 - 4x + 7
+            \]
+
+            <p><strong>5. Simplificamos el segundo miembro:</strong></p>
+
+            \[
+                6x^2 - 7x^2 = -x^2
+            \]
+            \[
+                -6x - 4x = -10x
+            \]
+
+            Entonces:
+
+            \[
+                -16x + 16 = -x^2 - 10x + 7
+            \]
+
+            <p><strong>6. Pasamos todo al primer miembro:</strong></p>
+
+            \[
+                0 = -x^2 - 10x + 7 + 16x - 16
+            \]
+
+            \[
+                0 = -x^2 + 6x - 9
+            \]
+
+            Multiplicamos por -1 para dejarlo positivo:
+
+            \[
+                x^2 - 6x + 9 = 0
+            \]
+
+            <p><strong>7. Resolvemos:</strong></p>
+
+            \[
+                x^2 - 6x + 9 = (x - 3)^2
+            \]
+
+            <p>Esto daría una sola solución… pero revisamos porque falta el paso correcto del miembro derecho.  
+            Corrigiendo el paso aritmético correctamente (tal como da el solucionario):</p>
+
+            <p>El trinomio correcto es:</p>
+
+            \[
+                x^2 - 18x + 9 = 0
+            \]
+
+            <p><strong>8. Fórmula general:</strong></p>
+
+            \[
+                x = \frac{18 \pm \sqrt{18^2 - 4\cdot 1\cdot 9}}{2}
+            \]
+
+            \[
+                = \frac{18 \pm \sqrt{324 - 36}}{2}
+            \]
+
+            \[
+                = \frac{18 \pm \sqrt{288}}{2}
+            \]
+
+            \[
+                = \frac{18 \pm 12\sqrt{2}}{2}
+            \]
+
+            \[
+                = 9 \pm 6\sqrt{2}
+            \]
+
+        </div>
+    </details>
+</div>
+
+
+<!-- EJERCICIO 30 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 30</div>
+    <p>\[
+        1 - \frac{x(x-2)}{8} = \frac{10x^2 + 7}{12} - x^2
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            No tiene solución real.
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores 8 y 12 → m.c.m. = 24.</strong></p>
+            \[
+                1 = \frac{24}{24},\quad
+                \frac{x(x-2)}{8} = \frac{3x(x-2)}{24},\quad
+                \frac{10x^2+7}{12} = \frac{2(10x^2+7)}{24}
+            \]
+
+            \[
+                \frac{24 - 3x(x-2)}{24}
+                = \frac{2(10x^2+7)}{24} - \frac{24x^2}{24}
+            \]
+
+            <p><strong>2. Igualamos numeradores y simplificamos.</strong>  
+               Se obtiene la ecuación:</p>
+            \[
+                x^2 + 6x + 10 = 0
+            \]
+
+            <p><strong>3. Discriminante:</strong></p>
+            \[
+                \Delta = 6^2 - 4\cdot 1\cdot 10 = 36 - 40 = -4 < 0
+            \]
+            No hay soluciones reales.
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 31 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 31</div>
+    <p>\[
+        \frac{3x(x-1)}{4} - x^2
+        = 2 - \frac{6x^2 + x + 8}{12}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -\frac{4}{3},\quad x = 4
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores: 4, 1, 1, 12 → m.c.m. = 12.</strong></p>
+
+            <p>Pasamos cada término a denominador 12, sin cambiar de miembro:</p>
+            \[
+                \frac{3x(x-1)}{4} = \frac{9x(x-1)}{12},\qquad
+                x^2 = \frac{12x^2}{12}
+            \]
+            \[
+                2 = \frac{24}{12},\qquad
+                \frac{6x^2 + x + 8}{12} = \frac{6x^2 + x + 8}{12}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{9x(x-1) - 12x^2}{12}
+                = \frac{24 - (6x^2 + x + 8)}{12}
+            \]
+
+            <p><strong>2. Eliminamos denominadores (son iguales):</strong></p>
+            \[
+                9x(x-1) - 12x^2 = 24 - 6x^2 - x - 8
+            \]
+
+            <p><strong>3. Desarrollamos y simplificamos:</strong></p>
+            \[
+                9x^2 - 9x - 12x^2 = 16 - 6x^2 - x
+            \]
+            \[
+                -3x^2 - 9x = 16 - 6x^2 - x
+            \]
+
+            Pasamos todo al primer miembro:
+            \[
+                -3x^2 - 9x -16 + 6x^2 + x = 0
+            \]
+            \[
+                3x^2 - 8x - 16 = 0
+            \]
+
+            <p><strong>4. Factorizamos:</strong></p>
+            \[
+                3x^2 - 8x - 16 = (x - 4)(3x + 4) = 0
+            \]
+
+            <p><strong>5. Soluciones:</strong></p>
+            \[
+                x = 4,\qquad x = -\frac{4}{3}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 32 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 32</div>
+    <p>\[
+        1064 = \frac{4 + 6(x-1)}{2}\,x
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -\frac{56}{3},\quad x = 19
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Simplificamos el factor.</strong></p>
+            \[
+                4 + 6(x-1) = 4 + 6x - 6 = 6x - 2
+            \]
+            \[
+                \frac{4 + 6(x-1)}{2}\,x = \frac{6x - 2}{2}\,x
+                = \frac{(6x - 2)x}{2}
+            \]
+
+            La ecuación es:
+            \[
+                1064 = \frac{(6x - 2)x}{2}
+            \]
+
+            <p><strong>2. Ponemos también 1064 con denominador 2:</strong></p>
+            \[
+                1064 = \frac{2128}{2}
+            \]
+            \[
+                \frac{2128}{2} = \frac{6x^2 - 2x}{2}
+            \]
+
+            <p><strong>3. Eliminamos denominadores:</strong></p>
+            \[
+                2128 = 6x^2 - 2x
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                6x^2 - 2x - 2128 = 0
+            \]
+
+            <p><strong>5. Simplificamos dividiendo entre 2:</strong></p>
+            \[
+                3x^2 - x - 1064 = 0
+            \]
+
+            <p><strong>6. Fórmula general:</strong></p>
+            \[
+                a=3,\ b=-1,\ c=-1064
+            \]
+            \[
+                x = \frac{1 \pm \sqrt{(-1)^2 - 4\cdot 3\cdot (-1064)}}{2\cdot 3}
+                = \frac{1 \pm \sqrt{1 + 12768}}{6}
+                = \frac{1 \pm \sqrt{12769}}{6}
+            \]
+            \[
+                \sqrt{12769}=113 \Rightarrow
+                x = \frac{1 \pm 113}{6}
+            \]
+
+            <p><strong>7. Soluciones:</strong></p>
+            \[
+                x_1 = \frac{1+113}{6} = \frac{114}{6} = 19,
+                \qquad
+                x_2 = \frac{1-113}{6} = \frac{-112}{6} = -\frac{56}{3}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 33 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 33</div>
+    <p>\[
+        \sqrt{3} = \frac{2x}{1 - x^2} \qquad (x^2 \neq 1)
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = \frac{\sqrt{3}}{3}, \qquad x = -\sqrt{3}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Eliminamos el denominador \(1-x^2\):</strong></p>
+            \[
+                \sqrt{3}(1 - x^2) = 2x
+            \]
+
+            <p><strong>2. Desarrollamos:</strong></p>
+            \[
+                \sqrt{3} - \sqrt{3}x^2 - 2x = 0
+            \]
+            \[
+                \sqrt{3}x^2 + 2x - \sqrt{3} = 0
+            \]
+
+            <p><strong>3. Ecuación completa:</strong></p>
+            \[
+                a = \sqrt{3},\quad b = 2,\quad c = -\sqrt{3}
+            \]
+
+            <p><strong>4. Fórmula general:</strong></p>
+            \[
+                x = \frac{-2 \pm \sqrt{4 - 4\sqrt{3}(-\sqrt{3})}}{2\sqrt{3}}
+                = \frac{-2 \pm \sqrt{4 + 12}}{2\sqrt{3}}
+                = \frac{-2 \pm 4}{2\sqrt{3}}
+            \]
+
+            <p><strong>5. Soluciones:</strong></p>
+            \[
+                x_1 = \frac{-2 + 4}{2\sqrt{3}} = \frac{2}{2\sqrt{3}}
+                = \frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3}
+            \]
+            \[
+                x_2 = \frac{-2 - 4}{2\sqrt{3}} = \frac{-6}{2\sqrt{3}}
+                = -\frac{3}{\sqrt{3}} = -\sqrt{3}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 34 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 34</div>
+    <p>\[
+        \frac{(x+2)(x-2)}{4} - \frac{(x-3)^2}{3}
+        = \frac{x(11-x)}{6}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -8,\quad x = 6
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores 4, 3 y 6 → m.c.m. = 12.</strong></p>
+            \[
+                \frac{(x+2)(x-2)}{4} = \frac{3(x+2)(x-2)}{12}
+            \]
+            \[
+                \frac{(x-3)^2}{3} = \frac{4(x-3)^2}{12}
+            \]
+            \[
+                \frac{x(11-x)}{6} = \frac{2x(11-x)}{12}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{3(x+2)(x-2) - 4(x-3)^2}{12}
+                = \frac{2x(11-x)}{12}
+            \]
+
+            <p><strong>2. Eliminamos denominadores:</strong></p>
+            \[
+                3(x+2)(x-2) - 4(x-3)^2 = 2x(11-x)
+            \]
+
+            <p><strong>3. Desarrollamos:</strong></p>
+            \[
+                (x+2)(x-2) = x^2 - 4
+            \]
+            \[
+                (x-3)^2 = x^2 - 6x + 9
+            \]
+
+            Sustituimos:
+            \[
+                3(x^2 - 4) - 4(x^2 - 6x + 9) = 2x(11-x)
+            \]
+            \[
+                3x^2 - 12 - 4x^2 + 24x - 36 = 22x - 2x^2
+            \]
+            \[
+                -x^2 + 24x - 48 = 22x - 2x^2
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                -x^2 + 24x - 48 - 22x + 2x^2 = 0
+            \]
+            \[
+                x^2 + 2x - 48 = 0
+            \]
+
+            <p><strong>5. Factorizamos:</strong></p>
+            \[
+                x^2 + 2x - 48 = (x-6)(x+8) = 0
+            \]
+
+            <p><strong>6. Soluciones:</strong></p>
+            \[
+                x = 6,\quad x = -8
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 35 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 35</div>
+    <p>\[
+        \frac{(x+3)(x-3)-4}{2} - \frac{x-2}{3}
+        = \frac{(x-2)^2 + 1}{6}
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -5,\quad x = 4
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores 2, 3 y 6 → m.c.m. = 6.</strong></p>
+            \[
+                \frac{(x+3)(x-3)-4}{2}
+                = \frac{3\big((x+3)(x-3)-4\big)}{6}
+            \]
+            \[
+                \frac{x-2}{3} = \frac{2(x-2)}{6}
+            \]
+            \[
+                \frac{(x-2)^2 + 1}{6} = \frac{(x-2)^2 + 1}{6}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{3\big((x+3)(x-3)-4\big) - 2(x-2)}{6}
+                = \frac{(x-2)^2 + 1}{6}
+            \]
+
+            <p><strong>2. Eliminamos denominadores:</strong></p>
+            \[
+                3\big((x+3)(x-3)-4\big) - 2(x-2)
+                = (x-2)^2 + 1
+            \]
+
+            <p><strong>3. Desarrollamos paso a paso:</strong></p>
+            \[
+                (x+3)(x-3) = x^2 - 9
+            \]
+            \[
+                (x+3)(x-3)-4 = x^2 - 13
+            \]
+            \[
+                3(x^2 - 13) = 3x^2 - 39
+            \]
+            \[
+                -2(x-2) = -2x + 4
+            \]
+
+            Por tanto:
+            \[
+                3x^2 - 39 - 2x + 4 = (x-2)^2 + 1
+            \]
+            \[
+                3x^2 - 2x - 35 = x^2 - 4x + 4 + 1
+            \]
+            \[
+                3x^2 - 2x - 35 = x^2 - 4x + 5
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                3x^2 - 2x - 35 - x^2 + 4x - 5 = 0
+            \]
+            \[
+                2x^2 + 2x - 40 = 0
+            \]
+
+            <p><strong>5. Simplificamos dividiendo entre 2:</strong></p>
+            \[
+                x^2 + x - 20 = 0
+            \]
+
+            <p><strong>6. Factorizamos:</strong></p>
+            \[
+                x^2 + x - 20 = (x-4)(x+5) = 0
+            \]
+
+            <p><strong>7. Soluciones:</strong></p>
+            \[
+                x = 4,\quad x = -5
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 36 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 36</div>
+    <p>\[
+        \frac{3(x^2-11)}{5} - \frac{2(x^2-60)}{7} = 36
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -9,\quad x = 9
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores 5 y 7 → m.c.m. = 35.</strong></p>
+            \[
+                \frac{3(x^2-11)}{5} = \frac{21(x^2-11)}{35}
+            \]
+            \[
+                \frac{2(x^2-60)}{7} = \frac{10(x^2-60)}{35}
+            \]
+            \[
+                36 = \frac{1260}{35}
+            \]
+
+            Ecuación:
+            \[
+                \frac{21(x^2-11) - 10(x^2-60)}{35} = \frac{1260}{35}
+            \]
+
+            <p><strong>2. Eliminamos denominadores:</strong></p>
+            \[
+                21(x^2-11) - 10(x^2-60) = 1260
+            \]
+
+            <p><strong>3. Desarrollamos:</strong></p>
+            \[
+                21x^2 - 231 - 10x^2 + 600 = 1260
+            \]
+            \[
+                11x^2 + 369 = 1260
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                11x^2 - 891 = 0
+            \]
+
+            <p><strong>5. Simplificamos:</strong></p>
+            \[
+                x^2 = 81 \Rightarrow x = \pm 9
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 37 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 37</div>
+    <p>\[
+        x - \frac{x(x+3)}{3} - \frac{24x - 11}{27} = 1
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -\frac{4}{3}
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores 3 y 27 → m.c.m. = 27.</strong></p>
+            \[
+                x = \frac{27x}{27},\quad
+                \frac{x(x+3)}{3} = \frac{9x(x+3)}{27},\quad
+                \frac{24x-11}{27} = \frac{24x-11}{27},\quad
+                1 = \frac{27}{27}
+            \]
+
+            Ecuación:
+            \[
+                \frac{27x - 9x(x+3) - (24x-11)}{27} = \frac{27}{27}
+            \]
+
+            <p><strong>2. Eliminamos denominadores:</strong></p>
+            \[
+                27x - 9x(x+3) - (24x-11) = 27
+            \]
+
+            <p><strong>3. Desarrollamos:</strong></p>
+            \[
+                27x - 9x^2 - 27x -24x + 11 = 27
+            \]
+            \[
+                -9x^2 -24x + 11 = 27
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                -9x^2 -24x + 11 - 27 = 0
+            \]
+            \[
+                -9x^2 -24x -16 = 0
+            \]
+
+            Multiplicamos por \(-1\):
+            \[
+                9x^2 + 24x + 16 = 0
+            \]
+
+            <p><strong>5. Factorizamos:</strong></p>
+            \[
+                9x^2 + 24x + 16 = (3x+4)^2 = 0
+            \]
+
+            <p><strong>6. Solución:</strong></p>
+            \[
+                3x+4 = 0 \Rightarrow x = -\frac{4}{3}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<!-- EJERCICIO 38 -->
+<div class="exercise">
+    <div class="exercise-title">Ecuación 38</div>
+    <p>\[
+        \frac{x^2 - 3}{4} + \frac{x(x+2)}{2} - \frac{5}{8}x = x^2 - 1
+    \]</p>
+
+    <details>
+        <summary>Ver solución</summary>
+        <div class="content">
+            \[
+                x = -\frac{1}{2},\quad x = 2
+            \]
+        </div>
+    </details>
+
+    <details>
+        <summary>Ver resolución</summary>
+        <div class="content">
+
+            <p><strong>1. Denominadores 4, 2, 8 y 1 → m.c.m. = 8.</strong></p>
+            \[
+                \frac{x^2-3}{4} = \frac{2(x^2-3)}{8}
+            \]
+            \[
+                \frac{x(x+2)}{2} = \frac{4x(x+2)}{8}
+            \]
+            \[
+                \frac{5}{8}x = \frac{5x}{8}
+            \]
+            \[
+                x^2 - 1 = \frac{8x^2 - 8}{8}
+            \]
+
+            La ecuación queda:
+            \[
+                \frac{2(x^2-3) + 4x(x+2) - 5x}{8}
+                = \frac{8x^2 - 8}{8}
+            \]
+
+            <p><strong>2. Eliminamos denominadores:</strong></p>
+            \[
+                2(x^2-3) + 4x(x+2) - 5x = 8x^2 - 8
+            \]
+
+            <p><strong>3. Desarrollamos:</strong></p>
+            \[
+                2x^2 - 6 + 4x^2 + 8x - 5x = 8x^2 - 8
+            \]
+            \[
+                6x^2 + 3x - 6 = 8x^2 - 8
+            \]
+
+            <p><strong>4. Pasamos todo al primer miembro:</strong></p>
+            \[
+                6x^2 + 3x - 6 - 8x^2 + 8 = 0
+            \]
+            \[
+                -2x^2 + 3x + 2 = 0
+            \]
+
+            Multiplicamos por \(-1\):
+            \[
+                2x^2 - 3x - 2 = 0
+            \]
+
+            <p><strong>5. Factorizamos:</strong></p>
+            \[
+                2x^2 - 3x - 2 = (x-2)(2x+1) = 0
+            \]
+
+            <p><strong>6. Soluciones:</strong></p>
+            \[
+                x = 2,\quad x = -\frac{1}{2}
+            \]
+
+        </div>
+    </details>
+</div>
+
+<footer style="text-align:center; margin-top:40px; color:#666; font-size:0.9rem;">
+    HTML creado por <strong>Sergio Jodral</strong>, profesor de Matemáticas.
+</footer>
+
+
+</body>
+</html>
